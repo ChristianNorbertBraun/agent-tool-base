@@ -38,7 +38,7 @@ EXTRA_TEXT_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}")  # a text value: 
 @dataclass(frozen=True)
 class Credential:
     name: str
-    kind: str                       # oauth, cookie, api-key, api-token, app-key, bot-token, bearer, deploy-key
+    kind: str                       # oauth, cookie, api-key, api-token, app-key, bot-token, bearer, deploy-key, password
     files: tuple[Path, ...]         # all of them must exist for the credential to count as present
     scopes: tuple[str, ...] = ()
 
